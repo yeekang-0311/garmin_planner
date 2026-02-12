@@ -17,7 +17,7 @@ Your YAML configuration should include the following sections:
 1. **User Credentials**:
    - create a `secrets.yaml` file in the `garmin_planner` folder and add your garmin connect credentials
    - ```yaml 
-     email: "your@email.com"`
+     email: "your@email.com"
      password: "mySecretPassword"
      ```
 
